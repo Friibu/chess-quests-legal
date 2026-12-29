@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chess Quests Privacy Policy</title><style>
+  body{margin:0;background:#141414;color:#E6E6E6;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.65}
+  main{max-width:820px;margin:0 auto;padding:40px 24px 64px}
+  h1{font-size:28px;margin:0 0 4px;color:#fff}
+  h2{font-size:18px;margin:32px 0 8px;color:#fff}
+  .muted{color:#A0A0A0}
+  a{color:#81B64C}
+  .notice{margin:20px 0;padding:12px 16px;border:1px solid #2E2E2E;border-left:4px solid #F5B942;border-radius:10px;background:#202020}
+  table{border-collapse:collapse;width:100%;margin:8px 0}
+  td,th{border:1px solid #2E2E2E;padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#202020;color:#fff}
+  nav a{margin-right:14px}
+</style></head>
+<body><main>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
+<h1>Chess Quests Privacy Policy</h1>
+<p class="muted">Last updated: 29 December 2026</p>
+<div class="notice">Chess Quests is not affiliated with, endorsed by, or sponsored by Chess.com.</div>
+
+<h2>1. Who is responsible</h2>
+<p>Chess Quests is an independent, fan-made browser extension. The person responsible for the data described here (the controller under the EU General Data Protection Regulation) can be contacted through the Chess.com user <a href="https://www.chess.com/member/friibus">friibus</a>.</p>
+
+<h2>2. Data we use</h2>
+<table>
+<tr><th>Data</th><th>Why</th><th>Where it is stored</th></tr>
+<tr><td>Your public Chess.com username</td><td>To know whose games to check and to show you on the leaderboard if you choose to appear</td><td>Your browser (chrome.storage.local) and Supabase cloud</td></tr>
+<tr><td>Public game data from the Chess.com Public API (results, moves in PGN, ratings, end times)</td><td>To check completed games against quests after games end</td><td>Processed in your browser; a cache of archive responses is kept locally. The leaderboard server reads public games to recompute scores and does not store the games.</td></tr>
+<tr><td>Public profile details (display name, avatar URL, title, public ratings)</td><td>To show your profile on the dashboard and leaderboard</td><td>Browser; display name, avatar and title are stored on the leaderboard only if you appear there</td></tr>
+<tr><td>Quest progress, XP, level, achievements, streaks, cosmetics, friends list and settings</td><td>To run the extension, show your Friends leaderboard, and sync progress across your computers</td><td>Browser and Supabase cloud</td></tr>
+<tr><td>Your Chess.com friends' usernames (optional)</td><td>When you click "Import from Chess.com" (or keep daily friend import on), your friends' usernames are read from your own Chess.com friends page while you are signed in and stored with your Chess Quests profile. Your Chess.com cookies and login session are never sent anywhere.</td><td>Browser and Supabase cloud</td></tr>
+<tr><td>A random install token</td><td>To link your browser install to your cloud save so unlinked installs cannot overwrite, opt out, or delete it</td><td>The token itself is stored in your browser; the server stores only a SHA-256 hash</td></tr>
+<tr><td>IP address</td><td>Rate limiting to protect the service from abuse</td><td>Only a short hash of the IP is kept in the rate-limit table, for the length of the rate-limit window (up to 10 minutes)</td></tr>
+</table>
+
+<h2>3. What we do not collect</h2>
+<p>Chess Quests never asks for or collects your Chess.com password, cookies, login tokens, email address, payment details, or browsing history outside Chess.com. It does not use analytics or advertising trackers, and it does not sell or share data for advertising.</p>
+
+<h2>4. No profile editing</h2>
+<p>Chess Quests never edits your Chess.com profile, settings, or account details. It only reads your signed-in username from the page sidebar and fetches your public games after they finish.</p>
+
+<h2>5. Public leaderboard</h2>
+<p>The leaderboard is public. It shows your public Chess.com username, display name, avatar, title, XP, level, rank and quest counts. It is turned on by default, and onboarding and Settings say so clearly. You can turn it off at any time in Settings → Leaderboard and Privacy. Turning it off removes your leaderboard entry from the server.</p>
+
+<h2>6. Legal basis (GDPR)</h2>
+<p>We process this data to provide the features you ask for (Article 6(1)(b) GDPR) and, for rate limiting and abuse prevention, on the basis of legitimate interest in keeping the service secure (Article 6(1)(f)). Showing you on the public leaderboard is based on your choice, which you can withdraw at any time by opting out.</p>
+
+<h2>7. Where data is stored</h2>
+<p>Cloud data is stored in Supabase in the EU (region eu-west-1, Ireland). Local data stays in your browser's extension storage. Chess.com receives requests for public data from your browser and from the leaderboard server, under Chess.com's own privacy policy.</p>
+
+<h2>8. Retention</h2>
+<p>Local data stays until you reset progress or uninstall the extension. Cloud data stays until you delete it with "Delete my cloud data" or ask us to delete it. Rate-limit records expire with their window.</p>
+
+<h2>9. Your rights</h2>
+<p>Under the GDPR you have the right to access, correct, delete, restrict or object to processing of your data, and to data portability. You can:</p>
+<ul>
+<li>export your progress as JSON in Settings → Data;</li>
+<li>opt out of the public leaderboard in Settings → Leaderboard and Privacy;</li>
+<li>delete your cloud data in Settings → Data → Delete my cloud data (from the install linked to your account);</li>
+<li>reset local progress in Settings → Data.</li>
+</ul>
+<p>You can also contact us via the Chess.com user <a href="https://www.chess.com/member/friibus">friibus</a>. You have the right to lodge a complaint with a supervisory authority, such as the Estonian Data Protection Inspectorate (Andmekaitse Inspektsioon).</p>
+
+<h2>10. Children</h2>
+<p>Chess Quests does not knowingly collect personal data from children beyond the public Chess.com data described above. If you are under the age required by your country for online services, ask a parent or guardian before using the cloud features.</p>
+
+<h2>11. Changes</h2>
+<p>If this policy changes, the new version will be included in the extension and the date above will be updated.</p>
+</main></body></html>
